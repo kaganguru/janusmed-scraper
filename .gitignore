@@ -1,0 +1,4 @@
+# ignore data, pycache, and venv
+data/
+__pycache__/
+venv/
